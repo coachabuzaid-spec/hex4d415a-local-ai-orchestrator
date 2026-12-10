@@ -1,10 +1,9 @@
 {
-    "version":  "0.2.1-preview",
-    "unit_tests_passed":  20,
-    "previous_isolated_smoke":  "PASS",
-    "actual_release_artifacts_verified":  2,
-    "actual_artifact_audit":  "PASS",
-    "release_download_hash_verified":  true,
-    "external_actions":  false,
+    "version":  "0.2.2-preview",
+    "unit_tests_passed":  21,
+    "portable_smoke":  "PASS",
+    "upstream_queue_scope_fix":  true,
+    "download_verified":  true,
+    "internal_audit_pass":  true,
     "commercial_ready":  false
 }

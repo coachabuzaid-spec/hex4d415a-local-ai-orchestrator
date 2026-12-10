@@ -1,6 +1,6 @@
 # HEX4D415A | Local AI Orchestrator
 
-**Private portable evaluation preview — v0.2.1-preview**
+**Private portable evaluation preview — v0.2.2-preview**
 
 Offline, durable orchestration for structured local content QA tasks.
 
@@ -10,7 +10,7 @@ Offline, durable orchestration for structured local content QA tasks.
 | Planned pricing | USD 199 / workstation / specified major version |
 | Commercial integration | Private |
 | Runtime | Python 3.12; SQLite; no third-party runtime packages |
-| Evidence | 20 local tests; isolated portable package smoke test |
+| Evidence | 21 local tests; isolated portable package smoke test |
 
 ## Verified preview capabilities
 
@@ -42,3 +42,6 @@ External AI/model integrations, production and cross-platform qualification, ind
 The price is planned, not a current checkout offer. Public issues are for non-confidential product questions only.
 ## v0.2.1 internal use
 Real release artifact names exposed an overly restrictive filename validator. Corrected and regression-tested. Two actual downloaded release packages matched their GitHub SHA-256 digests in a local audit. No customer data or production changes. See qualification.json.
+
+## v0.2.2 qualification
+A worker-kind scope defect found during isolated stress testing was corrected upstream and propagated to the private portable preview. 21 local tests, isolated demo and downloaded package integrity verification passed. The application-level check is not database authentication. No commercial release.
