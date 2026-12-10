@@ -1,6 +1,6 @@
 # HEX4D415A | Local AI Orchestrator
 
-**Private portable evaluation preview — v0.2.2-preview**
+**Private portable evaluation preview — v0.2.3-preview**
 
 Offline, durable orchestration for structured local content QA tasks.
 
@@ -10,7 +10,7 @@ Offline, durable orchestration for structured local content QA tasks.
 | Planned pricing | USD 199 / workstation / specified major version |
 | Commercial integration | Private |
 | Runtime | Python 3.12; SQLite; no third-party runtime packages |
-| Evidence | 21 local tests; isolated portable package smoke test |
+| Evidence | 23 local tests; isolated portable package smoke test |
 
 ## Verified preview capabilities
 
@@ -44,4 +44,7 @@ The price is planned, not a current checkout offer. Public issues are for non-co
 Real release artifact names exposed an overly restrictive filename validator. Corrected and regression-tested. Two actual downloaded release packages matched their GitHub SHA-256 digests in a local audit. No customer data or production changes. See qualification.json.
 
 ## v0.2.2 qualification
-A worker-kind scope defect found during isolated stress testing was corrected upstream and propagated to the private portable preview. 21 local tests, isolated demo and downloaded package integrity verification passed. The application-level check is not database authentication. No commercial release.
+A worker-kind scope defect found during isolated stress testing was corrected upstream and propagated to the private portable preview. 23 local tests, isolated demo and downloaded package integrity verification passed. The application-level check is not database authentication. No commercial release.
+
+## Reproducible package qualification
+Repeated portable builds from identical source bytes and the same toolchain now produce identical SHA-256 hashes. Fixed archive metadata and sorted allowlisted files; existing output cannot be overwritten. 23 unit tests and isolated Python 3.12/3.15 smoke tests passed. Downloaded release package verified and used to audit three existing internal artifacts. No cross-toolchain reproducibility or commercial approval claimed.

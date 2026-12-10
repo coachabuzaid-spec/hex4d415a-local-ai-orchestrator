@@ -1,9 +1,12 @@
 {
-    "version":  "0.2.2-preview",
-    "unit_tests_passed":  21,
-    "portable_smoke":  "PASS",
-    "upstream_queue_scope_fix":  true,
+    "version":  "0.2.3-preview",
+    "unit_tests_passed":  23,
+    "repeat_build_equal":  true,
     "download_verified":  true,
     "internal_audit_pass":  true,
+    "windows_python_runtime_smoke":  [
+                                         "3.12",
+                                         "3.15"
+                                     ],
     "commercial_ready":  false
 }
