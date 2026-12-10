@@ -1,6 +1,6 @@
 # HEX4D415A | Local AI Orchestrator
 
-**Private evaluation preview — v0.1.0-preview**
+**Private portable evaluation preview — v0.2.0-preview**
 
 Offline, durable orchestration for structured local content QA tasks.
 
@@ -10,22 +10,25 @@ Offline, durable orchestration for structured local content QA tasks.
 | Planned pricing | USD 199 / workstation / specified major version |
 | Commercial integration | Private |
 | Runtime | Python 3.12; SQLite; no third-party runtime packages |
-| Evidence | Local synthetic demonstration and 9 integration tests |
+| Evidence | 18 local tests; isolated portable package smoke test |
 
 ## Verified preview capabilities
 
 - Explicit task-kind allowlist, durable queue and bounded retries.
 - Transactional claims, fixed leases and stale completion rejection.
 - Batch processing and local CLI.
-- Storyboard metadata validation, transcript difference screening, media delivery planning, and digest manifest comparison.
+- Storyboard metadata validation, transcript difference screening, media delivery planning and digest manifest comparison.
+- Actual bounded local file integrity audit: detects a modified or missing file against an expected SHA-256 manifest.
 
-## Demonstration
+## Portable evaluation
 
-The actual synthetic demonstration is recorded in [demo-results.json](demo-results.json). Four valid jobs finished; one deliberately invalid job failed after two attempts. The transcript fixture contained a number change; the manifest fixture contained a digest mismatch. Neither constitutes human approval. The demonstration performed no external actions.
+A private Python zipapp was built and run in a separate directory using isolated interpreter mode. It requires Python 3.12 but no pip packages or administrator access. The release asset was downloaded again and its SHA-256 matched the original.
+
+[Qualification results](qualification.json) | [Original synthetic demo results](demo-results.json)
+
+The actual file audit used synthetic bytes, not customer or production data. The original demo completed four valid jobs and rejected one deliberately invalid job. No model or external platform was called. A matching digest is not proof of authenticity or permission. Human review remains required.
 
 ## Open-source foundations
-
-The following components are independently available under Apache-2.0:
 
 - [Lease Queue](https://github.com/coachabuzaid-spec/hex4d415a-lease-queue)
 - [Storyboard Guard](https://github.com/coachabuzaid-spec/hex4d415a-storyboard-guard)
@@ -34,6 +37,6 @@ The following components are independently available under Apache-2.0:
 
 ## Before commercial availability
 
-Production qualification, actual model/engine integrations, installer and deployment validation, independent security review, final commercial terms, support scope and verified payment/delivery channel remain pending. The preview is not a GPU scheduler, arbitrary command runner, distributed platform or model engine. No models, credentials, client data or proprietary implementation are published in this showcase.
+External AI/model integrations, production and cross-platform qualification, independent security review, final commercial terms, support scope and verified payment/delivery remain pending. This is not a GPU scheduler, distributed platform or model engine. No models, credentials, private media or proprietary implementation are published in this showcase.
 
-The price is planned, not a current checkout offer. No purchase or payment is accepted here. Public issues, if enabled, are for non-confidential questions about this showcase only.
+The price is planned, not a current checkout offer. Public issues are for non-confidential product questions only.

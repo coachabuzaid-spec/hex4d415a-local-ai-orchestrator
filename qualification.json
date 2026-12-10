@@ -1,0 +1,15 @@
+{
+    "version":  "0.2.0-preview",
+    "unit_tests_passed":  18,
+    "portable_smoke":  "PASS",
+    "clean_directory":  true,
+    "python_isolated_mode":  true,
+    "package_bytes":  16264,
+    "demo_done":  4,
+    "demo_failed":  1,
+    "integrity_match":  true,
+    "tamper_detected":  true,
+    "release_download_hash_verified":  true,
+    "external_actions":  false,
+    "commercial_ready":  false
+}
