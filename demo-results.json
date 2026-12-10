@@ -1,0 +1,33 @@
+{
+    "version":  "0.1.0-preview",
+    "fixture":  "synthetic",
+    "counts":  {
+                   "done":  4,
+                   "failed":  1,
+                   "queued":  0,
+                   "running":  0
+               },
+    "attempts_processed":  6,
+    "results":  {
+                    "manifest":  {
+                                     "review_required":  true,
+                                     "status":  "changed"
+                                 },
+                    "media":  {
+                                  "name":  "output - aaaaaaaa.mp4",
+                                  "state":  "new"
+                              },
+                    "storyboard":  {
+                                       "human_review_required":  true,
+                                       "scene_count":  1,
+                                       "status":  "metadata_valid"
+                                   },
+                    "transcript":  {
+                                       "approved":  false,
+                                       "critical_count":  1,
+                                       "state":  "requires_pronunciation_review",
+                                       "word_error_rate":  0.5
+                                   }
+                },
+    "external_actions":  false
+}
