@@ -48,3 +48,9 @@ A worker-kind scope defect found during isolated stress testing was corrected up
 
 ## Reproducible package qualification
 Repeated portable builds from identical source bytes and the same toolchain now produce identical SHA-256 hashes. Fixed archive metadata and sorted allowlisted files; existing output cannot be overwritten. 23 unit tests and isolated Python 3.12/3.15 smoke tests passed. Downloaded release package verified and used to audit three existing internal artifacts. No cross-toolchain reproducibility or commercial approval claimed.
+
+## Licensing inquiries - email first
+
+[Request a licensing quotation or evaluation](mailto:hex4d415a@gmail.com?subject=Licensing%20inquiry%20-%20Local%20AI%20Orchestrator&body=Hello%20HEX4D415A%2C%0D%0A%0D%0AI%20am%20interested%20in%20Local%20AI%20Orchestrator.%0D%0AOrganization%3A%0D%0ACountry%3A%0D%0AOperating%20system%3A%0D%0AIntended%20use%3A%0D%0A%0D%0APlease%20confirm%20evaluation%20availability%20and%20licensing%20terms.) - **hex4d415a@gmail.com**.
+
+Email is the official inquiry and quotation channel. Availability, scope, price and license are confirmed individually. After a product is approved for sale and the terms accepted, private bank-transfer instructions may be provided by email, subject to account eligibility. No checkout, card payment, public banking details or advance payment for unavailable previews. Approved delivery is arranged privately after actual settlement is confirmed. Current evaluation status and limitations above remain unchanged.
